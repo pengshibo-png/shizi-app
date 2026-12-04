@@ -192,3 +192,10 @@ cp apps/learner/android/keystore.properties.example apps/learner/android/keystor
 这个 App 的全部设计假设是"一位具体的老人"。如果你打算给自家长辈用，
 **先确认两件事**：她听普通话是否舒服（音频是标准普通话，没有方言音色），
 以及她戴眼镜看这个字号是否真的吃力——这两条任何设计规范都替代不了。
+
+---
+
+## 作者与作品主页 / Author & Showcase
+
+- **作品详情页**：[识字 · 给老人的离线汉字学习 App](https://pengshibo.com/works/shizi-app/)
+- **作者官网**：[柔水.DESIGN（彭世博） · pengshibo.com](https://pengshibo.com/)
